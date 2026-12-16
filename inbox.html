@@ -1,0 +1,1588 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1F7A6B">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="收集箱">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="icon" type="image/png" sizes="180x180" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<title>收集箱</title>
+<style>
+:root{
+  --bg:#F6F5F1; --card:#FFFFFF; --ink:#1F2328; --sub:#5B6470; --line:#E4E2DC;
+  --accent:#1F7A6B; --accent-soft:#E6F2EF; --warn:#9A5B00; --warn-soft:#FBF0DC;
+  --danger:#B3261E; --danger-soft:#FBE9E7; --radius:16px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--ink);
+  font:16px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  padding:0 0 calc(96px + env(safe-area-inset-bottom));
+  max-width:520px;margin:0 auto;
+}
+.top{padding:calc(14px + env(safe-area-inset-top)) 16px 4px}
+.top-row{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+h1{font-size:24px;margin:0;letter-spacing:.5px}
+.link{background:none;border:none;color:var(--accent);font-size:14px;padding:6px 2px;cursor:pointer}
+.rule{margin:6px 0 0;color:var(--sub);font-size:13px}
+.view{padding:8px 16px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin:10px 0}
+.section-title{font-size:13px;color:var(--sub);margin:18px 2px 6px;display:flex;justify-content:space-between;align-items:center}
+.section-title span{font-variant-numeric:tabular-nums}
+.hint{margin:8px 0 0;color:var(--sub);font-size:13px}
+.cap-head{display:flex;justify-content:space-between;align-items:baseline;font-size:14px}
+.cap-head b{font-variant-numeric:tabular-nums;font-size:15px}
+.bar{height:8px;border-radius:99px;background:#EDEBE5;margin-top:8px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--accent);border-radius:99px;transition:width .25s}
+.bar.warn i{background:var(--warn)}
+.cap-full{background:var(--warn-soft);border-color:#EBD9B4}
+.cap-full .hint{color:var(--warn)}
+.cap-sub{margin:10px 0 0;padding-top:10px;border-top:1px dashed var(--line);font-size:13px;color:var(--sub)}
+.input,.select,.textarea{
+  width:100%;font:inherit;color:var(--ink);background:#FBFAF7;border:1px solid var(--line);
+  border-radius:12px;padding:12px;margin-top:8px;outline:none;
+}
+.input:focus,.select:focus,.textarea:focus{border-color:var(--accent);background:#fff}
+.select:disabled{opacity:.45;cursor:not-allowed}
+.textarea{min-height:88px;resize:vertical}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:2px}
+.chip{
+  border:1px solid var(--line);background:#FBFAF7;color:var(--sub);
+  border-radius:99px;padding:8px 14px;font-size:14px;cursor:pointer;min-height:38px;
+}
+.chip[aria-checked="true"],.chip.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:600}
+.chip.add{border-style:dashed;color:var(--accent);font-weight:600;padding:8px 12px}
+.chip:disabled{opacity:.45;cursor:not-allowed}
+.srcrow{display:flex;align-items:flex-start;gap:8px;margin-top:12px}
+.srcrow .chips{flex:1;margin-top:0}
+.fieldlabel{font-size:13px;color:var(--sub);margin:14px 0 6px}
+.btnrow{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.btn{
+  flex:1;min-height:46px;border-radius:12px;border:1px solid var(--accent);background:var(--accent);color:#fff;
+  font:inherit;font-weight:600;cursor:pointer;padding:10px 14px;
+}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.ghost{background:#fff;color:var(--accent)}
+.btn.danger{background:#fff;border-color:var(--danger);color:var(--danger)}
+.btn.small{min-height:38px;padding:6px 12px;font-size:14px;flex:0 0 auto;font-weight:500}
+.blocktitle{font-size:13px;font-weight:600;margin:12px 0 0;color:var(--accent)}
+.cardblock{border-top:1px dashed var(--line);margin-top:12px;padding-top:2px}
+.list{display:flex;flex-direction:column;gap:10px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:12px 16px}
+.item-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.tag{font-size:12px;background:var(--accent-soft);color:var(--accent);border-radius:6px;padding:2px 8px;white-space:nowrap}
+.tag.todo{background:var(--warn-soft);color:var(--warn)}
+.tag.idea{background:#EEF0F6;color:#3B4A6B}
+.date{font-size:12px;color:var(--sub);font-variant-numeric:tabular-nums}
+.item-left{display:flex;align-items:center;gap:8px;min-width:0}
+.grip{color:#B3AFA4;line-height:1;cursor:grab;padding:0;width:26px;height:26px;flex:0 0 auto;display:block;touch-action:none;-webkit-user-drag:none;border-radius:8px}
+.grip:active{color:#7C776B;cursor:grabbing}
+.item{user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.item.dragging{box-shadow:0 14px 30px rgba(20,22,25,.2);transform:scale(1.01);z-index:30;background:#fff;cursor:grabbing}
+.item-placeholder{border:1px dashed #D7D4CB;border-radius:var(--radius);background:#F1EFE9}
+body.dragging-on{user-select:none;-webkit-user-select:none}
+.age{font-size:12px;border:1px solid var(--line);border-radius:6px;padding:2px 8px;color:var(--sub);background:#FBFAF7;white-space:nowrap;font-variant-numeric:tabular-nums}
+.age.warn{background:var(--warn-soft);border-color:#EBD9B4;color:var(--warn);font-weight:600}
+.age.danger{background:var(--danger-soft);border-color:#F0C9C4;color:var(--danger);font-weight:600}
+.age.dead{background:#ECEBE8;border-color:#DCDAD3;color:#7A7F87;font-weight:600}
+.item.expiring{opacity:.75}
+.expire-warn{margin:8px 0 0;font-size:13px;color:var(--danger)}
+.legend{margin:0 2px 8px}
+.item-text{margin:8px 0 0;font-size:16px;word-break:break-word}
+.item-why{margin:4px 0 0;color:var(--sub);font-size:14px;word-break:break-word}
+.item-url{display:inline-block;margin-top:6px;font-size:13px;color:var(--accent);word-break:break-all}
+.item-acts{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+details{margin-top:8px}
+summary{font-size:13px;color:var(--accent);cursor:pointer}
+.kv{margin:6px 0 0;font-size:14px}
+.kv b{color:var(--sub);font-weight:500}
+.empty{color:var(--sub);font-size:14px;text-align:center;padding:18px 8px;border:1px dashed var(--line);border-radius:var(--radius)}
+.slot-line{font-size:13px;color:var(--sub)}
+.slot-val{font-size:20px;font-weight:600;margin-top:4px}
+.row{display:flex;align-items:center;gap:10px;margin-top:10px}
+.row .label{font-size:14px;color:var(--sub);white-space:nowrap}
+.row .select{margin-top:0}
+.timer{font-size:52px;font-weight:700;text-align:center;font-variant-numeric:tabular-nums;letter-spacing:1px;margin:6px 0}
+.wiz-head{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--sub)}
+.wiz-head b{font-size:15px;color:var(--ink);font-variant-numeric:tabular-nums}
+.tip{font-size:13px;color:var(--sub);border:1px dashed var(--line);border-radius:var(--radius);padding:10px 12px;margin:14px 0;display:flex;gap:10px;align-items:flex-start}
+.tip button{background:none;border:none;color:var(--accent);font-size:13px;cursor:pointer;padding:0;white-space:nowrap}
+.tabs{
+  position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);
+  border-top:1px solid var(--line);display:flex;max-width:520px;margin:0 auto;
+  padding-bottom:env(safe-area-inset-bottom);z-index:20;
+}
+.tabs button{
+  flex:1;background:none;border:none;padding:10px 0 8px;font:inherit;font-size:12px;color:var(--sub);cursor:pointer;
+  display:flex;flex-direction:column;align-items:center;gap:3px;min-height:56px;justify-content:center;
+}
+.tabs button .ico{width:22px;height:22px;display:block}
+.tabs button.on{color:var(--accent);font-weight:600}
+.badge{display:inline-block;min-width:17px;height:17px;border-radius:99px;background:var(--warn);color:#fff;font-size:11px;line-height:17px;padding:0 5px;margin-left:4px;font-weight:600}
+.badge.idea{background:#3B4A6B}
+.modal{position:fixed;inset:0;background:rgba(20,22,25,.5);display:flex;align-items:center;justify-content:center;padding:18px;z-index:40}
+.modal-box{background:#fff;border-radius:16px;padding:18px;width:100%;max-width:420px;max-height:90vh;overflow:auto}
+.modal-box h2{font-size:18px;margin:0 0 6px}
+.modal-box .btn{width:100%;margin-top:10px;flex:none}
+.srclist{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+.srcrow-item{display:flex;justify-content:space-between;align-items:center;border:1px solid var(--line);border-radius:12px;padding:8px 12px}
+.toast{
+  position:fixed;left:50%;transform:translateX(-50%);bottom:104px;background:#22262B;color:#fff;
+  padding:10px 16px;border-radius:99px;font-size:14px;z-index:60;opacity:0;pointer-events:none;transition:opacity .2s;max-width:88%;text-align:center;
+  display:flex;align-items:center;justify-content:center;gap:10px;
+}
+.toast.show{opacity:.95}
+.toast.can-undo{pointer-events:auto}
+.toast-undo{background:none;border:1px solid rgba(255,255,255,.55);color:#fff;border-radius:99px;padding:3px 10px;font:inherit;font-size:13px;cursor:pointer;white-space:nowrap;flex:0 0 auto}
+.toast-undo:active{background:rgba(255,255,255,.18)}
+
+/* —— v3.2：图标、使用统计、示例数据、关于页 —— */
+.top-links{display:flex;gap:2px;flex:0 0 auto}
+.stats{margin:4px 0 0;font-size:12px;color:var(--sub);font-variant-numeric:tabular-nums}
+.item.demo{border-style:dashed;background:#FCFBF7}
+.tag.demo{background:#EFEDE7;color:#6B6459}
+.section-title .link{font-size:13px;padding:0 2px;min-height:auto}
+.about .lead{font-size:15px;line-height:1.6;font-weight:600;margin:6px 0 12px}
+.about h3{font-size:13px;color:var(--accent);margin:16px 0 4px;letter-spacing:.3px}
+.about p{font-size:14px;margin:4px 0;line-height:1.7}
+.about ul{margin:4px 0;padding-left:18px}
+.about li{font-size:14px;line-height:1.75;margin:3px 0}
+.about .edge{background:var(--warn-soft);border:1px solid #EBD9B4;border-radius:12px;padding:8px 12px;margin-top:6px}
+.about .edge li{color:#5F4A1F}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="top-row">
+    <h1 id="pageTitle">收集箱</h1>
+    <div class="top-links">
+      <button class="link" id="btnAbout">关于</button>
+      <button class="link" id="btnBackup">备份</button>
+    </div>
+  </div>
+  <p class="rule" id="pageRule"></p>
+  <p class="stats" id="statsLine"></p>
+</header>
+
+<main>
+  <section class="view" id="view-inbox">
+    <div class="card" id="capCard">
+      <div class="cap-head"><span>箱内容量</span><b id="capNum">0 / 30</b></div>
+      <div class="bar" id="capBarWrap"><i id="capBar"></i></div>
+      <p class="hint" id="capHint"></p>
+      <p class="cap-sub" id="ideaCapLine"></p>
+    </div>
+
+    <form class="card" id="addForm" autocomplete="off" novalidate>
+      <div class="fieldlabel" style="margin-top:0">记的是什么</div>
+      <div class="chips" id="kindChips" role="radiogroup" aria-label="类型"></div>
+
+      <div id="srcRow" class="srcrow">
+        <div class="chips" id="srcChips" role="radiogroup" aria-label="来源"></div>
+        <button type="button" class="chip add" id="btnSrcAdd" aria-label="添加来源">＋</button>
+      </div>
+      <div id="srcAddBox" hidden>
+        <input class="input" id="srcNew" maxlength="8" placeholder="来源名称（最多 8 个字，如：小红书）">
+        <p class="hint" id="srcLimitHint"></p>
+        <div class="btnrow">
+          <button type="button" class="btn small" id="srcAddOk">添加</button>
+          <button type="button" class="btn ghost small" id="srcAddCancel">取消</button>
+          <button type="button" class="btn ghost small" id="srcManage">管理来源</button>
+        </div>
+      </div>
+
+      <input class="input" id="fText" maxlength="80" placeholder="一句话：这周想读什么？">
+      <input class="input" id="fWhy" maxlength="60" placeholder="为什么想读它？（一行就够）">
+      <input class="input" id="fNext" maxlength="60" placeholder="它让我想做什么？（可不填）" hidden>
+      <div id="planWrap" hidden>
+        <div class="fieldlabel" style="margin-top:10px">什么时候探索（可不填）</div>
+        <div class="row" style="margin-top:0">
+          <label class="label" for="fPlanDay">日期</label>
+          <select class="select" id="fPlanDay"></select>
+        </div>
+        <div class="row">
+          <label class="label" for="fPlanTime">时间</label>
+          <select class="select" id="fPlanTime"></select>
+        </div>
+      </div>
+
+      <div class="cardblock" id="cardBlock" hidden>
+        <p class="blocktitle">5 分钟卡片 · 当场读完才能保存</p>
+        <input class="input" id="c1" maxlength="60" placeholder="结论 1（必填）">
+        <input class="input" id="c2" maxlength="60" placeholder="结论 2">
+        <input class="input" id="c3" maxlength="60" placeholder="结论 3">
+        <input class="input" id="q1" maxlength="60" placeholder="问题 1（最多三个，可留空）">
+        <input class="input" id="q2" maxlength="60" placeholder="问题 2">
+        <input class="input" id="q3" maxlength="60" placeholder="问题 3">
+        <input class="input" id="cm" maxlength="80" placeholder="这对我意味着什么（必填）">
+      </div>
+
+      <div class="btnrow">
+        <button type="submit" class="btn" id="btnInbox">进箱</button>
+        <button type="button" class="btn ghost" id="btnRead2">2 分钟读完</button>
+        <button type="submit" class="btn" id="btnCardSave" hidden>读完并存资料库</button>
+        <button type="submit" class="btn" id="btnIdea" hidden>写进待探索队列</button>
+      </div>
+      <p class="hint" id="formHint"></p>
+    </form>
+
+    <div class="section-title"><span>待读资料库 <span id="inboxCount"></span></span><button class="link" id="btnDemoClear" hidden>清空示例</button></div>
+    <p class="hint legend">按住条目左上角的六个点，上下拖动排序。进库 5 天变黄、6 天变红、7 天变灰；超过 7 天的内容将被删除。</p>
+    <p class="hint legend" id="demoNote" hidden>带「示例」标记的几条是演示用的，看懂后点右上「清空示例」清掉；它们占箱子容量，但不计入使用统计。</p>
+    <div class="list" id="inboxList"></div>
+
+    <div class="tip" id="tipHome">
+      <span>iPhone / Android：浏览器菜单里选「添加到主屏幕」，就能像 App 一样点开。</span>
+      <button id="tipClose">知道了</button>
+    </div>
+  </section>
+
+  <section class="view" id="view-explore" hidden>
+    <div class="card" id="slotCard">
+      <div class="slot-line" id="planHead">接下来要探索的</div>
+      <div class="slot-val" id="planVal">还没排时间</div>
+      <p class="hint" id="planIdea"></p>
+      <p class="hint">到点就做；结束时交一页笔记，写清楚结论和下一步。</p>
+      <div class="row">
+        <label class="label" for="durSel">这次做多久</label>
+        <select class="select" id="durSel">
+          <option value="30">30 分钟</option>
+          <option value="60">60 分钟</option>
+          <option value="90">90 分钟</option>
+          <option value="120">120 分钟</option>
+        </select>
+      </div>
+      <div class="btnrow"><button class="btn" id="btnStart">开始探索时段</button></div>
+    </div>
+
+    <div class="card" id="runCard" hidden>
+      <div class="slot-line" id="runHead">探索时段进行中</div>
+      <div class="timer" id="runTime">00:00</div>
+      <p class="hint">时间到会提醒你收尾。提前结束也可以，但同样要交一页笔记。</p>
+      <div class="btnrow"><button class="btn ghost" id="btnEndNow">提前结束</button></div>
+    </div>
+
+    <div class="card">
+      <div class="slot-line">待探索的念头 <span id="ideaCount"></span></div>
+      <p class="hint">新念头在「收集箱」里写：选「念头」，写一句，顺手定个探索时间。</p>
+      <p class="hint">每条只有三种结局：探索完了、存、删。没有「以后再说」。</p>
+      <div class="list" id="ideaList" style="margin-top:12px"></div>
+      <details id="ideaDoneBox">
+        <summary id="ideaDoneSum">已处理的念头</summary>
+        <div class="list" id="ideaDoneList" style="margin-top:10px"></div>
+      </details>
+    </div>
+
+    <div class="section-title">探索记录 <span id="sessionCount"></span></div>
+    <div class="list" id="sessionList"></div>
+  </section>
+
+  <section class="view" id="view-review" hidden>
+    <div class="card" id="rvStart">
+      <div class="slot-line">周复盘 · 30 分钟</div>
+      <p class="hint">每周花一段时间进行复盘：</p>
+      <ol class="hint" style="margin:4px 0 0;padding-left:20px">
+        <li>清空收集箱</li>
+        <li>复盘本周的「时间黑洞」——拯救被不知不觉吞掉的时间</li>
+        <li>记录被探索的新念头</li>
+      </ol>
+      <p class="hint" id="rvLast"></p>
+      <div class="btnrow"><button class="btn" id="btnRvStart">开始周复盘</button></div>
+    </div>
+
+    <div class="card" id="rvWizard" hidden>
+      <div class="wiz-head"><span id="rvStep"></span><b id="rvTime">30:00</b></div>
+      <div id="rvBody"></div>
+      <div class="btnrow">
+        <button class="btn ghost" id="rvBack">上一步</button>
+        <button class="btn" id="rvNext">下一步</button>
+      </div>
+      <p class="hint" id="rvHint"></p>
+    </div>
+
+    <div class="section-title">复盘记录 <span id="reviewCount"></span></div>
+    <div class="list" id="reviewList"></div>
+  </section>
+
+  <section class="view" id="view-lib" hidden>
+    <div class="card">
+      <input class="input" id="libSearch" placeholder="搜索资料库（标题 / 为什么 / 卡片内容）">
+      <div class="chips" id="libFilter" style="margin-top:10px"></div>
+    </div>
+    <div class="section-title">已存 <span id="libCount"></span></div>
+    <div class="list" id="libList"></div>
+  </section>
+</main>
+
+<nav class="tabs" id="tabs">
+  <button data-tab="inbox" class="on"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 13.5V6.5A1.5 1.5 0 0 1 5.5 5h13A1.5 1.5 0 0 1 20 6.5v7"/><path d="M4 13.5h4l1.6 2.4h4.8l1.6-2.4h4"/><path d="M4 13.5v4A1.5 1.5 0 0 0 5.5 19h13a1.5 1.5 0 0 0 1.5-1.5v-4"/></svg><span>收集箱<span id="tabBadge"></span></span></button>
+  <button data-tab="explore"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M15.3 8.7l-2.1 4.5-4.5 2.1 2.1-4.5z"/></svg><span>探索时段<span id="tabIdeaBadge"></span></span></button>
+  <button data-tab="review"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="15" rx="2.5"/><path d="M8 3.5v4M16 3.5v4M3.5 10.5h17"/></svg><span>周复盘</span></button>
+  <button data-tab="lib"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4.5h10a1.5 1.5 0 0 1 1.5 1.5v14L12 16.2 5.5 20V6A1.5 1.5 0 0 1 7 4.5z"/></svg><span>资料库</span></button>
+</nav>
+
+<div class="modal" id="m2" hidden>
+  <div class="modal-box">
+    <h2>当场读 · 2 分钟</h2>
+    <p class="hint" id="m2Text" style="margin-top:0"></p>
+    <div class="timer" id="m2Time">2:00</div>
+    <button class="btn" id="m2Done">读完了，存资料库</button>
+    <button class="btn ghost" id="m2Inbox">还没读完，进箱</button>
+    <button class="btn danger" id="m2Del">不值得，删</button>
+  </div>
+</div>
+
+<div class="modal" id="mEnd" hidden>
+  <div class="modal-box">
+    <h2>时间到</h2>
+    <p class="hint" style="margin-top:0">研究的终点是决定，不是查累了。写下这一页就收工。</p>
+    <button class="btn" id="mEndGo">写一页笔记</button>
+  </div>
+</div>
+
+<div class="modal" id="mNote" hidden>
+  <div class="modal-box">
+    <h2>一页笔记</h2>
+    <p class="hint" style="margin-top:0">两项都写完才能保存——这是这个时段的出口。</p>
+    <textarea class="textarea" id="noteC" placeholder="结论：这次查到了什么？"></textarea>
+    <input class="input" id="noteN" placeholder="下一步：接下来做什么？">
+    <button class="btn" id="noteSave" disabled>保存并结束</button>
+  </div>
+</div>
+
+<div class="modal" id="mSrc" hidden>
+  <div class="modal-box">
+    <h2>管理来源</h2>
+    <p class="hint" style="margin-top:0">删掉来源不会删掉已有条目，它们会保留原来的来源名。最多 8 个。</p>
+    <div class="srclist" id="srcListBox"></div>
+    <button class="btn ghost" id="mSrcClose">关闭</button>
+  </div>
+</div>
+
+<div class="modal" id="mBackup" hidden>
+  <div class="modal-box">
+    <h2>备份与恢复</h2>
+    <p class="hint" style="margin-top:0">数据只存在这台手机的浏览器里。换手机或清缓存前，先导出备份。</p>
+    <button class="btn" id="bkExport">导出备份文件</button>
+    <button class="btn ghost" id="bkCopy">复制备份内容</button>
+    <button class="btn ghost" id="bkImportBtn">从文件导入</button>
+    <input type="file" id="bkFile" accept="application/json,.json" hidden>
+    <button class="btn danger" id="bkClear">清空全部数据</button>
+    <button class="btn ghost" id="bkClose">关闭</button>
+  </div>
+</div>
+
+<div class="modal" id="mExpire" hidden>
+  <div class="modal-box">
+    <h2>超过 7 天的内容</h2>
+    <p class="hint" style="margin-top:0">下面这些已经进库超过 7 天。删掉以后 6 秒内还能点「撤销」找回来。</p>
+    <div class="list" id="expireList" style="margin-top:10px"></div>
+    <button class="btn danger" id="expireDel">删除这些内容</button>
+    <button class="btn ghost" id="expireKeep">再留一天</button>
+  </div>
+</div>
+
+<div class="modal" id="mEdit" hidden>
+  <div class="modal-box">
+    <h2>改一条</h2>
+    <p class="hint" style="margin-top:0">改完直接生效；改错了再点一次「改」就能改回来。</p>
+    <input class="input" id="edText" maxlength="80" placeholder="一句话">
+    <input class="input" id="edWhy" maxlength="60" placeholder="为什么想读它？">
+    <input class="input" id="edNext" maxlength="60" placeholder="它让我想做什么？">
+    <div id="edPlanWrap" hidden>
+      <div class="fieldlabel" style="margin-top:10px">什么时候探索（可不填）</div>
+      <div class="row" style="margin-top:0">
+        <label class="label" for="edPlanDay">日期</label>
+        <select class="select" id="edPlanDay"></select>
+      </div>
+      <div class="row">
+        <label class="label" for="edPlanTime">时间</label>
+        <select class="select" id="edPlanTime"></select>
+      </div>
+    </div>
+    <button class="btn" id="edSave">保存修改</button>
+    <button class="btn ghost" id="edCancel">取消</button>
+  </div>
+</div>
+
+<div class="modal" id="mAbout" hidden>
+  <div class="modal-box about">
+    <h2>关于这个收集箱</h2>
+    <p class="lead">给「一收藏就再也读不进去」的人：东西只能进箱子，7 天内要么读掉，要么删掉。</p>
+    <h3>为什么做</h3>
+    <p>我自己就是这样：收藏夹里躺着几百篇，一篇没读。2025 年 Pocket 关停，很多分析都在说同一件事——收藏的文章，八成再没打开过。所以这里不是「存东西」的地方，是「逼你清掉」的工具。</p>
+    <h3>三个部件</h3>
+    <ul>
+      <li><b>收集箱</b>：刷到想读的只写一行，不当场打开；箱满 30 条就不能再加。</li>
+      <li><b>探索时段</b>：冒出一个要花很久才能想清楚的新想法时，先记下来、给它定一个开始时间；到点去做，结束交一页笔记——结论加下一步。</li>
+      <li><b>周复盘</b>：每周一段时间，清空收集箱、复盘时间黑洞、记下这周探索的念头。</li>
+    </ul>
+    <h3>做到什么程度</h3>
+    <p>三个部件都能跑，数据只在本机。75 条测试用例里 67 条通过、5 条还没实测、3 条随功能删除作废；另外补了 98 项自动检查，全部通过。</p>
+    <h3>诚实边界</h3>
+    <div class="edge">
+      <ul>
+        <li>数据只在这台设备的浏览器里。没有账号、没有云同步，换设备前先导出备份——这是刻意的，不是没做完。</li>
+        <li>手机真机还没全部走查：震动、长按拖动、手机把页面挂到后台再回来时的计时，都要真机试。</li>
+        <li>页面第一版由 AI 按需求一次写出；之后的每处改动，都是我在浏览器里真实点击、发现问题、描述、验收的，过程记在《迭代记录》里。</li>
+        <li>它现在是个能用的工具，不是成品 App：不做账号、推送、云端同步。</li>
+      </ul>
+    </div>
+    <button class="btn" id="aboutBackup">导出备份</button>
+    <button class="btn ghost" id="aboutClose">关闭</button>
+  </div>
+</div>
+
+<div class="toast" id="toast"><span id="toastText"></span><button type="button" class="toast-undo" id="toastUndo" hidden>撤销</button></div>
+
+<script>
+(function(){
+'use strict';
+
+var KEY = 'inbox.v1';
+var LIMIT = 30;
+var IDEA_LIMIT = 10;
+var SRC_LIMIT = 8;
+var DEFAULT_SOURCES = ['知乎','B站','小红书','AI总结'];
+var KINDS = [{k:'content', label:'内容'}, {k:'idea', label:'念头'}];
+var RULES = {
+  inbox: '内容：2 分钟能读完的当场读；读不完的只写一行。箱满 30 条必须先清。',
+  explore: '当脑海中产生一个需要很多时间来探索的新想法，却不能因此耽误正在做的其他事情时，就将想法记下来，定一个后面的时间段进行探索。',
+  review: '每周花一段时间，把这一周收尾——复盘不是审判。',
+  lib: '读过、值得留下的东西都在这里。'
+};
+
+function blank(){
+  return {v:3, items:[], sessions:[], reviews:[], slot:null, running:null, tipHome:true,
+          sources:DEFAULT_SOURCES.slice(), stats:{firstAt:Date.now(), cleared:0}};
+}
+
+/* 第一次打开（这台设备上还没有任何数据）时放三条示例：带「示例」标记、可一键清空、不计入使用统计 */
+function seed(){
+  var d = blank();
+  var now = Date.now();
+  d.items = [
+    {id:'demo-1', ord:-3, kind:'content', source:'知乎', text:'为什么「稍后读」最后都变成了「永不读」',
+     why:'想弄清楚自己为什么只囤不读', url:'', next:'', status:'inbox', card:null, createdAt:now, readAt:null, demo:true},
+    {id:'demo-2', ord:-2, kind:'content', source:'B站', text:'8 分钟讲清楚：怎样用 30 分钟做一次周复盘',
+     why:'周复盘试过两次都断了', url:'', next:'', status:'inbox', card:null, createdAt:now, readAt:null, demo:true},
+    {id:'demo-3', ord:0, kind:'idea', source:'', text:'给收集箱加一条：一周没读的东西自动消失',
+     why:'', url:'', next:'先看看别人怎么处理超期', status:'idea', card:null, createdAt:now, readAt:null, demo:true}
+  ];
+  return d;
+}
+
+function migrate(d){
+  if(!Array.isArray(d.items)) d.items = [];
+  if(!Array.isArray(d.sources) || !d.sources.length) d.sources = DEFAULT_SOURCES.slice();
+  for(var i=0;i<d.items.length;i++){
+    var it = d.items[i];
+    if(!it.kind){
+      if(it.source === '念头'){ it.kind = 'idea'; it.source = ''; }
+      else { it.kind = 'content'; }
+    }
+    if(it.kind === 'idea' && (it.status === 'inbox' || it.status === 'todo')) it.status = 'idea';
+    if(!it.status) it.status = (it.kind === 'idea') ? 'idea' : 'inbox';
+  }
+  /* v2 → v3：取消「本周待读」，原排下周的条目并回待读资料库；按现有顺序生成排序值 */
+  if(!d.v || d.v < 3){
+    var n = 0;
+    for(var j=0;j<d.items.length;j++){
+      var x = d.items[j];
+      if(x.kind === 'content'){
+        if(x.status === 'todo') x.status = 'inbox';
+        if(typeof x.ord !== 'number') x.ord = n++;
+      }
+    }
+  }
+  /* v3.1 → v3.2：补使用统计。第一天按最早的那条数据算，不然用了一周的人会显示「已用 1 天」 */
+  if(!d.stats || typeof d.stats !== 'object') d.stats = {firstAt: Date.now(), cleared: 0};
+  if(typeof d.stats.cleared !== 'number') d.stats.cleared = 0;
+  var first = d.stats.firstAt || Date.now();
+  d.items.forEach(function(i){ if(i.createdAt && i.createdAt < first) first = i.createdAt; });
+  d.sessions.forEach(function(s){ if(s.date && s.date < first) first = s.date; });
+  d.reviews.forEach(function(r){ if(r.date && r.date < first) first = r.date; });
+  d.stats.firstAt = first;
+  d.v = 3;
+  return d;
+}
+
+function load(){
+  try{
+    var raw = localStorage.getItem(KEY);
+    if(!raw) return seed();
+    var d = JSON.parse(raw);
+    var b = blank();
+    for(var k in b){ if(!(k in d)) d[k] = b[k]; }
+    return migrate(d);
+  }catch(e){ return blank(); }
+}
+var db = load();
+function save(){
+  try{ localStorage.setItem(KEY, JSON.stringify(db)); }
+  catch(e){ toast('存不了：浏览器禁用了本地存储'); }
+}
+
+function $(id){ return document.getElementById(id); }
+function uid(){ return Date.now().toString(36) + Math.random().toString(36).slice(2,7); }
+function esc(s){
+  return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
+    return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+  });
+}
+function pad(n){ return n < 10 ? '0' + n : '' + n; }
+function fmt(ts){
+  var d = new Date(ts);
+  return pad(d.getMonth()+1) + '-' + pad(d.getDate()) + ' ' + pad(d.getHours()) + ':' + pad(d.getMinutes());
+}
+function mmss(ms){
+  var s = Math.max(0, Math.ceil(ms/1000));
+  var h = Math.floor(s/3600), m = Math.floor(s%3600/60), sec = s%60;
+  return h > 0 ? h + ':' + pad(m) + ':' + pad(sec) : pad(m) + ':' + pad(sec);
+}
+var toastTimer = null;
+function toast(msg, canUndo){
+  var t = $('toast'), btn = $('toastUndo');
+  $('toastText').textContent = msg;
+  btn.hidden = !canUndo;
+  t.classList.toggle('can-undo', !!canUndo);
+  t.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){
+    t.classList.remove('show');
+    t.classList.remove('can-undo');
+    btn.hidden = true;
+    if(canUndo) undoState = null;
+  }, canUndo ? 6000 : 2200);
+}
+function buzz(){
+  try{ if(navigator.vibrate) navigator.vibrate([180,90,180]); }catch(e){}
+}
+
+/* 删除一律走这里：删完 6 秒内可以点「撤销」原样放回去 */
+var undoState = null;
+/* 什么算「清掉一条」：待读资料库里真正属于我的内容。示例条目不算 */
+function countAsCleared(it){
+  return !!(it && it.kind === 'content' && it.status === 'inbox' && !it.demo);
+}
+function deleteMany(ids, msg){
+  if(!ids || !ids.length) return;
+  var order = db.items.map(function(i){ return i.id; });
+  var removed = db.items.filter(function(i){ return ids.indexOf(i.id) >= 0; });
+  if(!removed.length) return;
+  var clearedN = removed.filter(countAsCleared).length;
+  db.items = db.items.filter(function(i){ return ids.indexOf(i.id) < 0; });
+  db.stats.cleared += clearedN;
+  undoState = {order: order, removed: removed, clearedN: clearedN};
+  save();
+  renderAll();
+  toast(msg, true);
+}
+function undoDelete(){
+  if(!undoState) return;
+  var pool = {};
+  undoState.removed.forEach(function(i){ pool[i.id] = i; });
+  db.items.forEach(function(i){ pool[i.id] = i; });
+  var seen = {};
+  undoState.order.forEach(function(id){ seen[id] = true; });
+  var rebuilt = [];
+  undoState.order.forEach(function(id){ if(pool[id]) rebuilt.push(pool[id]); });
+  var extras = db.items.filter(function(i){ return !seen[i.id]; });
+  db.items = extras.concat(rebuilt);
+  db.stats.cleared = Math.max(0, db.stats.cleared - (undoState.clearedN || 0));
+  undoState = null;
+  save();
+  renderAll();
+  toast('已撤销，内容回来了');
+}
+$('toastUndo').addEventListener('click', undoDelete);
+
+var currentTab = 'inbox';
+function switchTab(tab){
+  currentTab = tab;
+  ['inbox','explore','review','lib'].forEach(function(t){
+    $('view-' + t).hidden = (t !== tab);
+  });
+  var btns = $('tabs').querySelectorAll('button');
+  for(var i=0;i<btns.length;i++){ btns[i].classList.toggle('on', btns[i].getAttribute('data-tab') === tab); }
+  $('pageTitle').textContent = {inbox:'收集箱', explore:'探索时段', review:'周复盘', lib:'资料库'}[tab];
+  $('pageRule').textContent = RULES[tab];
+  $('statsLine').hidden = (tab !== 'inbox');
+  window.scrollTo(0,0);
+  if(tab === 'inbox') checkExpired();
+}
+
+function byKind(kind, status){
+  return db.items.filter(function(i){ return i.kind === kind && i.status === status; });
+}
+function inboxItems(){ return byKind('content','inbox'); }
+function todoItems(){ return byKind('content','todo'); }
+function ideaItems(){ return byKind('idea','idea'); }
+function ideaDoneItems(){ return byKind('idea','done'); }
+function libItems(){ return db.items.filter(function(i){ return i.status === 'lib'; }); }
+function findItem(id){
+  for(var i=0;i<db.items.length;i++){ if(db.items[i].id === id) return db.items[i]; }
+  return null;
+}
+
+var curKind = 'content';
+var curSrc = db.sources[0] || '';
+function srcValid(){
+  if(db.sources.indexOf(curSrc) < 0) curSrc = db.sources[0] || '';
+}
+function renderChips(){
+  srcValid();
+  $('kindChips').innerHTML = KINDS.map(function(o){
+    return '<button type="button" class="chip" role="radio" aria-checked="' + (o.k === curKind) + '" data-kind="' + o.k + '">' + o.label + '</button>';
+  }).join('');
+  var isIdea = (curKind === 'idea');
+  $('srcRow').hidden = isIdea;
+  $('srcChips').innerHTML = db.sources.map(function(s){
+    return '<button type="button" class="chip" role="radio" aria-checked="' + (s === curSrc) + '" data-src="' + esc(s) + '">' + esc(s) + '</button>';
+  }).join('');
+  $('srcLimitHint').textContent = db.sources.length >= SRC_LIMIT
+    ? '已有 ' + SRC_LIMIT + ' 个来源，达到上限。可以先在「管理来源」里删掉一个。'
+    : '已有 ' + db.sources.length + ' 个来源，上限 ' + SRC_LIMIT + ' 个。';
+  $('fWhy').hidden = isIdea;
+  $('fNext').hidden = !isIdea;
+  $('planWrap').hidden = !isIdea;
+  $('fText').placeholder = isIdea ? '脑子里冒出了什么？' : '一句话：这周想读什么？';
+  var isCard = (!isIdea && curSrc === 'AI总结');
+  $('cardBlock').hidden = !isCard;
+  $('btnInbox').hidden = isIdea || isCard;
+  $('btnRead2').hidden = isIdea || isCard;
+  $('btnCardSave').hidden = !isCard;
+  $('btnIdea').hidden = !isIdea;
+  var n = inboxItems().length;
+  $('btnInbox').disabled = n >= LIMIT;
+  $('btnIdea').disabled = ideaItems().length >= IDEA_LIMIT;
+  var hint = '';
+  if(isIdea){
+    hint = ideaItems().length >= IDEA_LIMIT
+      ? '念头队列满了（' + IDEA_LIMIT + ' 条）。先去探索时段处理一条。'
+      : '念头不进 30 条的箱子，进探索时段的待探索队列（' + ideaItems().length + ' / ' + IDEA_LIMIT + '）。';
+  }else if(n >= LIMIT){
+    hint = '箱满了。先清一条，才能再加——没有「以后再说」。';
+  }else if(!db.sources.length){
+    hint = '还没有来源，点右上角的「＋」加一个。';
+  }
+  $('formHint').textContent = hint;
+}
+
+function renderCap(){
+  var n = inboxItems().length;
+  $('capNum').textContent = n + ' / ' + LIMIT;
+  var pct = Math.min(100, Math.round(n / LIMIT * 100));
+  $('capBar').style.width = pct + '%';
+  var full = n >= LIMIT;
+  $('capCard').classList.toggle('cap-full', full);
+  $('capBarWrap').classList.toggle('warn', n >= LIMIT - 5);
+  $('capHint').textContent = full
+    ? '箱满了。先清一条，才能再加——没有「以后再说」。'
+    : (n >= LIMIT - 5 ? '快满了，剩 ' + (LIMIT - n) + ' 条。' : '还剩 ' + (LIMIT - n) + ' 条。');
+  var ideas = ideaItems().length;
+  $('ideaCapLine').textContent = '待探索的念头：' + ideas + ' / ' + IDEA_LIMIT + '（在「探索时段」页处理）';
+  var badge = $('tabBadge');
+  badge.innerHTML = n > 0 ? '<span class="badge">' + n + '</span>' : '';
+  var ibadge = $('tabIdeaBadge');
+  ibadge.innerHTML = ideas > 0 ? '<span class="badge idea">' + ideas + '</span>' : '';
+}
+
+function kv(label, arr){
+  var lines = arr.filter(function(x){ return x; });
+  if(!lines.length) return '';
+  return '<p class="kv"><b>' + label + '：</b>' + lines.map(esc).join('；') + '</p>';
+}
+
+function itemHTML(it, mode){
+  var acts = '';
+  var editBtn = '<button class="btn ghost small" data-act="edit" data-id="' + it.id + '">改</button>';
+  if(mode === 'inbox'){
+    acts = editBtn
+         + '<button class="btn ghost small" data-act="lib" data-id="' + it.id + '">读完了</button>'
+         + '<button class="btn danger small" data-act="del" data-id="' + it.id + '">删</button>';
+  }else if(mode === 'todo'){
+    acts = editBtn
+         + '<button class="btn ghost small" data-act="lib" data-id="' + it.id + '">读完了</button>'
+         + '<button class="btn danger small" data-act="del" data-id="' + it.id + '">没读，删</button>';
+  }else if(mode === 'lib'){
+    acts = editBtn
+         + '<button class="btn danger small" data-act="del" data-id="' + it.id + '">删除</button>';
+  }
+  var card = '';
+  if(it.card){
+    card = '<details><summary>5 分钟卡片</summary>'
+      + kv('结论', [it.card.c1, it.card.c2, it.card.c3])
+      + kv('问题', [it.card.q1, it.card.q2, it.card.q3])
+      + kv('意味着', [it.card.mean])
+      + '</details>';
+  }
+  var tagCls = it.demo ? 'tag demo' : (it.status === 'todo' ? 'tag todo' : 'tag');
+  var tagTxt = it.demo ? ('示例 · ' + esc(it.source))
+    : (it.status === 'todo' ? esc(it.source) + ' · 本周待读' : esc(it.source));
+  var inLib = (mode === 'inbox');
+  var days = inLib ? ageDays(it) : 0;
+  var grip = inLib ? '<svg class="grip" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><g fill="currentColor"><circle cx="8" cy="5" r="2"/><circle cx="16" cy="5" r="2"/><circle cx="8" cy="12" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="8" cy="19" r="2"/><circle cx="16" cy="19" r="2"/></g></svg>' : '';
+  var right = inLib ? ageBadge(it) : ('<span class="date">' + fmt(it.createdAt) + '</span>');
+  var warn = (inLib && days >= 7) ? '<p class="expire-warn">超过 7 天的内容将被删除</p>' : '';
+  return '<div class="item' + (it.demo ? ' demo' : '') + (inLib && days >= 7 ? ' expiring' : '') + '" data-id="' + it.id + '">'
+    + '<div class="item-top"><span class="item-left">' + grip + '<span class="' + tagCls + '">' + tagTxt + '</span></span>' + right + '</div>'
+    + '<p class="item-text">' + esc(it.text) + '</p>'
+    + (it.why ? '<p class="item-why">为什么想读：' + esc(it.why) + '</p>' : '')
+    + (it.url ? '<a class="item-url" href="' + esc(it.url) + '" target="_blank" rel="noopener">' + esc(it.url) + '</a>' : '')
+    + card
+    + warn
+    + (acts ? '<div class="item-acts">' + acts + '</div>' : '')
+    + '</div>';
+}
+
+function ideaHTML(it, mode){
+  var acts = '';
+  var editBtn = '<button class="btn ghost small" data-act="edit" data-id="' + it.id + '">改</button>';
+  if(mode === 'idea'){
+    acts = editBtn
+         + '<button class="btn ghost small" data-act="ideaDone" data-id="' + it.id + '">探索完了</button>'
+         + '<button class="btn ghost small" data-act="ideaLib" data-id="' + it.id + '">存 · 资料库</button>'
+         + '<button class="btn danger small" data-act="del" data-id="' + it.id + '">删</button>';
+  }else if(mode === 'done'){
+    acts = editBtn
+         + '<button class="btn ghost small" data-act="ideaBack" data-id="' + it.id + '">退回队列</button>'
+         + '<button class="btn danger small" data-act="del" data-id="' + it.id + '">删</button>';
+  }else if(mode === 'lib'){
+    acts = editBtn
+         + '<button class="btn danger small" data-act="del" data-id="' + it.id + '">删除</button>';
+  }
+  var tagHTML = it.demo
+    ? '<span class="tag demo">示例 · 念头' + (mode === 'done' ? ' · 已处理' : '') + '</span>'
+    : '<span class="tag idea">念头' + (mode === 'done' ? ' · 已处理' : '') + '</span>';
+  return '<div class="item' + (it.demo ? ' demo' : '') + '">'
+    + '<div class="item-top">' + tagHTML + '<span class="date">' + fmt(it.createdAt) + '</span></div>'
+    + '<p class="item-text">' + esc(it.text) + '</p>'
+    + (it.next ? '<p class="item-why">想做什么：' + esc(it.next) + '</p>' : '')
+    + (it.planAt ? '<p class="item-why">定了：' + fmt(it.planAt) + ' 开始探索' + ((it.status === 'idea' && it.planAt <= Date.now()) ? ' · 该开始了' : '') + '</p>' : '')
+    + (it.url ? '<a class="item-url" href="' + esc(it.url) + '" target="_blank" rel="noopener">' + esc(it.url) + '</a>' : '')
+    + (acts ? '<div class="item-acts">' + acts + '</div>' : '')
+    + '</div>';
+}
+
+function renderInbox(){
+  renderCap();
+  renderChips();
+  var list = inboxItems().slice().sort(function(a,b){
+    var ao = (typeof a.ord === 'number') ? a.ord : 0;
+    var bo = (typeof b.ord === 'number') ? b.ord : 0;
+    return ao - bo;
+  });
+  $('inboxCount').textContent = list.length + ' 条';
+  $('inboxList').innerHTML = list.length ? list.map(function(i){ return itemHTML(i,'inbox'); }).join('')
+    : '<div class="empty">资料库是空的。刷到想读的东西就写一行，别当场打开。</div>';
+  $('tipHome').hidden = !db.tipHome;
+  var demos = db.items.filter(function(i){ return i.demo; }).length;
+  $('btnDemoClear').hidden = !demos;
+  $('demoNote').hidden = !demos;
+  renderStats();
+}
+
+function readForm(){
+  var text = $('fText').value.trim();
+  if(!text){ toast('先写一句话'); $('fText').focus(); return null; }
+  return {
+    kind: curKind,
+    source: curKind === 'idea' ? '' : curSrc,
+    text: text,
+    why: curKind === 'idea' ? '' : $('fWhy').value.trim(),
+    planAt: curKind === 'idea' ? planFromPickers($('fPlanDay'), $('fPlanTime')) : 0,
+    next: curKind === 'idea' ? $('fNext').value.trim() : ''
+  };
+}
+function clearForm(){
+  ['fText','fWhy','fNext','c1','c2','c3','q1','q2','q3','cm'].forEach(function(id){ $(id).value = ''; });
+  $('fPlanDay').value = '';
+  $('fPlanTime').value = '20:00';
+  $('fPlanTime').disabled = true;
+}
+function nextOrd(){
+  var min = null;
+  db.items.forEach(function(i){
+    if(i.kind === 'content' && typeof i.ord === 'number'){
+      if(min === null || i.ord < min) min = i.ord;
+    }
+  });
+  return min === null ? 0 : min - 1;
+}
+function addContent(base, status, card){
+  var it = {
+    id: uid(), ord: nextOrd(), kind: 'content', source: base.source, text: base.text, why: base.why, url: '',
+    next: '', status: status, card: card || null, createdAt: Date.now(), readAt: status === 'lib' ? Date.now() : null
+  };
+  db.items.unshift(it);
+  save();
+  return it;
+}
+function addIdea(text, next, planAt){
+  var it = {
+    id: uid(), kind: 'idea', source: '', text: text, why: '', url: '', next: next || '', planAt: planAt || 0,
+    status: 'idea', card: null, createdAt: Date.now(), readAt: null
+  };
+  db.items.unshift(it);
+  save();
+  return it;
+}
+
+$('addForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  var base = readForm();
+  if(!base) return;
+  if(base.kind === 'idea'){
+    if(ideaItems().length >= IDEA_LIMIT){ toast('念头队列满了，先处理一条'); return; }
+    addIdea(base.text, base.next, base.planAt);
+    clearForm(); renderAll(); toast('已进待探索队列');
+    return;
+  }
+  if(!db.sources.length){ toast('先加一个来源'); return; }
+  if(curSrc === 'AI总结'){
+    var c1 = $('c1').value.trim(), cm = $('cm').value.trim();
+    if(!c1 || !cm){ toast('结论 1 和「这对我意味着什么」必填'); return; }
+    addContent(base, 'lib', {
+      c1: c1, c2: $('c2').value.trim(), c3: $('c3').value.trim(),
+      q1: $('q1').value.trim(), q2: $('q2').value.trim(), q3: $('q3').value.trim(), mean: cm
+    });
+    clearForm(); renderAll(); toast('卡片已存进资料库');
+    return;
+  }
+  if(inboxItems().length >= LIMIT){ toast('箱满了，先清一条'); return; }
+  addContent(base, 'inbox');
+  clearForm(); renderAll(); toast('已进箱');
+});
+
+$('btnRead2').addEventListener('click', function(){
+  var base = readForm();
+  if(!base) return;
+  if(base.kind === 'idea'){ toast('念头不用当场读，写进队列就行'); return; }
+  if(inboxItems().length >= LIMIT){ toast('箱满了，先清一条'); return; }
+  var it = addContent(base, 'inbox');
+  clearForm(); renderAll();
+  t2 = {endAt: Date.now() + 120000, id: it.id, expired: false};
+  $('m2Text').textContent = it.source + '：' + it.text;
+  $('m2').hidden = false;
+});
+
+var t2 = null;
+var exploreEndShown = false;   /* 探索时段到点只提醒一次 */
+function closeM2(){ t2 = null; $('m2').hidden = true; }
+function resolveM2(act){
+  if(!t2) return;
+  var it = findItem(t2.id);
+  if(it){
+    if(act === 'lib'){
+      if(countAsCleared(it)) db.stats.cleared++;
+      it.status = 'lib'; it.readAt = Date.now(); toast('读完了，存资料库');
+    }
+    else if(act === 'del'){ closeM2(); deleteMany([it.id], '已从箱子删掉 1 条'); return; }
+    else { toast('已进箱'); }
+    save();
+  }
+  closeM2(); renderAll();
+}
+$('m2Done').addEventListener('click', function(){ resolveM2('lib'); });
+$('m2Inbox').addEventListener('click', function(){ resolveM2('inbox'); });
+$('m2Del').addEventListener('click', function(){ resolveM2('del'); });
+
+document.addEventListener('click', function(e){
+  var b = e.target.closest ? e.target.closest('[data-act]') : null;
+  if(!b) return;
+  var act = b.getAttribute('data-act'), id = b.getAttribute('data-id');
+  var it = findItem(id);
+  if(!it) return;
+  if(act === 'edit'){ openEdit(id); return; }
+  else if(act === 'todo'){ it.status = 'todo'; }
+  else if(act === 'lib'){ if(countAsCleared(it)) db.stats.cleared++; it.status = 'lib'; it.readAt = Date.now(); }
+  else if(act === 'ideaDone'){ it.status = 'done'; it.doneAt = Date.now(); toast('这条念头处理完了'); }
+  else if(act === 'ideaBack'){ it.status = 'idea'; }
+  else if(act === 'ideaLib'){ it.status = 'lib'; it.readAt = Date.now(); }
+  else if(act === 'del'){ deleteMany([id], '已删 1 条'); return; }
+  save(); renderAll();
+  if(wizard) renderWizard();
+});
+
+$('kindChips').addEventListener('click', function(e){
+  var b = e.target.closest('[data-kind]');
+  if(!b) return;
+  curKind = b.getAttribute('data-kind');
+  renderChips();
+});
+$('srcChips').addEventListener('click', function(e){
+  var b = e.target.closest('[data-src]');
+  if(!b) return;
+  curSrc = b.getAttribute('data-src');
+  renderChips();
+});
+$('tipClose').addEventListener('click', function(){ db.tipHome = false; save(); renderInbox(); });
+
+$('btnSrcAdd').addEventListener('click', function(){
+  $('srcAddBox').hidden = false;
+  $('srcNew').value = '';
+  $('srcNew').focus();
+});
+$('srcAddCancel').addEventListener('click', function(){ $('srcAddBox').hidden = true; });
+$('srcAddOk').addEventListener('click', function(){
+  var name = $('srcNew').value.trim();
+  if(!name){ toast('先写来源名称'); return; }
+  if(name === '念头'){ toast('「念头」是单独一类，不能当来源'); return; }
+  if(db.sources.indexOf(name) >= 0){ toast('这个来源已经有了'); return; }
+  if(db.sources.length >= SRC_LIMIT){ toast('最多 ' + SRC_LIMIT + ' 个来源'); return; }
+  db.sources.push(name);
+  curSrc = name;
+  save();
+  $('srcAddBox').hidden = true;
+  renderAll();
+  toast('已添加来源「' + name + '」');
+});
+$('srcNew').addEventListener('keydown', function(e){
+  if(e.key === 'Enter'){ e.preventDefault(); $('srcAddOk').click(); }
+});
+$('srcManage').addEventListener('click', function(){ renderSrcModal(); $('mSrc').hidden = false; });
+$('mSrcClose').addEventListener('click', function(){ $('mSrc').hidden = true; });
+function renderSrcModal(){
+  $('srcListBox').innerHTML = db.sources.length
+    ? db.sources.map(function(s){
+        return '<div class="srcrow-item"><span>' + esc(s) + '</span>'
+          + '<button class="btn danger small" data-delsrc="' + esc(s) + '">删除</button></div>';
+      }).join('')
+    : '<div class="empty">还没有来源。</div>';
+}
+$('srcListBox').addEventListener('click', function(e){
+  var b = e.target.closest('[data-delsrc]');
+  if(!b) return;
+  var name = b.getAttribute('data-delsrc');
+  db.sources = db.sources.filter(function(s){ return s !== name; });
+  srcValid();
+  save();
+  renderSrcModal();
+  renderAll();
+  toast('已删除来源「' + name + '」，已有条目不受影响');
+});
+
+/* ---------- 待读资料库：进库天数、拖拽排序、超期确认 ---------- */
+/* 进库天数按自然日算：昨晚 23:50 进库，今天早上看到的就是「进库 1 天」 */
+function dayStart(ts){
+  var d = new Date(ts);
+  d.setHours(0,0,0,0);
+  return d.getTime();
+}
+function ageDays(it){
+  var d = Math.round((dayStart(Date.now()) - dayStart(it.createdAt)) / 86400000);
+  return d < 0 ? 0 : d;
+}
+function ageBadge(it){
+  var d = ageDays(it);
+  var cls = (d === 5) ? ' warn' : (d === 6 ? ' danger' : (d >= 7 ? ' dead' : ''));
+  return '<span class="age' + cls + '">' + (d === 0 ? '今天进库' : ('进库 ' + d + ' 天')) + '</span>';
+}
+function expiredItems(){
+  var now = Date.now();
+  return db.items.filter(function(i){
+    return i.kind === 'content' && i.status === 'inbox' && !i.demo && ageDays(i) > 7
+      && !(i.snoozeUntil && i.snoozeUntil > now);
+  });
+}
+function checkExpired(){
+  var list = expiredItems();
+  if(!list.length){ $('mExpire').hidden = true; return; }
+  $('expireList').innerHTML = list.map(function(it){
+    return '<div class="item"><div class="item-top"><span class="item-left"><span class="tag">' + esc(it.source) + '</span></span>' + ageBadge(it) + '</div>'
+      + '<p class="item-text">' + esc(it.text) + '</p></div>';
+  }).join('');
+  $('mExpire').hidden = false;
+}
+$('expireDel').addEventListener('click', function(){
+  var ids = expiredItems().map(function(i){ return i.id; });
+  $('mExpire').hidden = true;
+  deleteMany(ids, '已删除 ' + ids.length + ' 条超期内容');
+});
+$('expireKeep').addEventListener('click', function(){
+  var now = Date.now();
+  expiredItems().forEach(function(i){ i.snoozeUntil = now + 86400000; });
+  save(); $('mExpire').hidden = true; renderAll();
+  toast('再留一天');
+});
+
+var drag = null;
+function dragCards(){
+  return Array.prototype.slice.call($('inboxList').querySelectorAll('.item[data-id]'));
+}
+/* 开始拖动：原位置留一个虚线占位，条目本身变成浮动的一层，跟着手指走 */
+function startDragMove(){
+  var el = drag.el;
+  var r = el.getBoundingClientRect();
+  drag.active = true;
+  drag.height = r.height;
+  drag.top0 = r.top;
+  drag.offsetY = 0;
+  var ph = document.createElement('div');
+  ph.className = 'item-placeholder';
+  ph.style.height = r.height + 'px';
+  drag.placeholder = ph;
+  el.parentNode.insertBefore(ph, el);
+  el.classList.add('dragging');
+  el.style.position = 'fixed';
+  el.style.left = r.left + 'px';
+  el.style.top = r.top + 'px';
+  el.style.width = r.width + 'px';
+  el.style.height = r.height + 'px';
+  el.style.margin = '0';
+  el.style.transition = 'none';
+  document.body.classList.add('dragging-on');
+  buzz();
+}
+/* 用拖到的高度决定占位放在谁前面；被挤动的条目补一小段位移，看起来不跳 */
+function movePlaceholder(centerY){
+  var ph = drag.placeholder, list = $('inboxList');
+  var els = dragCards().filter(function(c){ return c !== drag.el; });
+  var before = {};
+  els.forEach(function(c){ before[c.getAttribute('data-id')] = c.offsetTop; });
+  var target = null;
+  for(var i=0;i<els.length;i++){
+    var r = els[i].getBoundingClientRect();
+    if(centerY < r.top + r.height/2){ target = els[i]; break; }
+  }
+  var all = Array.prototype.slice.call(list.children).filter(function(c){ return c !== drag.el; });
+  var cur = all.indexOf(ph);
+  var want = target ? all.indexOf(target) : all.length - 1;
+  if(cur === want) return;
+  if(target) list.insertBefore(ph, target); else list.appendChild(ph);
+  var moved = els.filter(function(c){ return c.offsetTop !== before[c.getAttribute('data-id')]; });
+  if(!moved.length) return;
+  moved.forEach(function(c){
+    c.style.transition = 'none';
+    c.style.transform = 'translateY(' + (before[c.getAttribute('data-id')] - c.offsetTop) + 'px)';
+  });
+  requestAnimationFrame(function(){
+    moved.forEach(function(c){
+      c.style.transition = 'transform .16s ease';
+      c.style.transform = '';
+    });
+    setTimeout(function(){ moved.forEach(function(c){ c.style.transition = ''; c.style.transform = ''; }); }, 220);
+  });
+}
+$('inboxList').addEventListener('pointerdown', function(e){
+  var grip = e.target.closest ? e.target.closest('.grip') : null;
+  if(!grip) return;
+  var card = grip.closest('.item[data-id]');
+  if(!card) return;
+  if(e.button !== undefined && e.button !== 0) return;
+  e.preventDefault();
+  try{ grip.setPointerCapture(e.pointerId); }catch(err){}
+  drag = {el: card, pointerId: e.pointerId, startX: e.clientX, startY: e.clientY, active: false};
+});
+window.addEventListener('pointermove', function(e){
+  if(!drag) return;
+  if(drag.pointerId !== undefined && e.pointerId !== undefined && e.pointerId !== drag.pointerId) return;
+  if(!drag.active){
+    if(Math.abs(e.clientY - drag.startY) < 3 && Math.abs(e.clientX - drag.startX) < 3) return;
+    startDragMove();
+  }
+  e.preventDefault();
+  var oy = e.clientY - drag.startY;
+  var top = Math.max(4, drag.top0 + oy);
+  drag.el.style.top = top + 'px';
+  movePlaceholder(top + drag.height/2);
+});
+function endDrag(){
+  if(!drag) return;
+  var d = drag;
+  drag = null;
+  if(!d.active) return;
+  var el = d.el;
+  el.classList.remove('dragging');
+  document.body.classList.remove('dragging-on');
+  if(d.placeholder && d.placeholder.parentNode){
+    d.placeholder.parentNode.insertBefore(el, d.placeholder);
+    d.placeholder.parentNode.removeChild(d.placeholder);
+  }
+  el.style.position = ''; el.style.left = ''; el.style.top = '';
+  el.style.width = ''; el.style.height = ''; el.style.margin = ''; el.style.transition = '';
+  var ids = dragCards().map(function(c){ return c.getAttribute('data-id'); });
+  ids.forEach(function(id, i){ var it = findItem(id); if(it) it.ord = i; });
+  save();
+  toast('顺序已保存');
+}
+window.addEventListener('pointerup', endDrag);
+window.addEventListener('pointercancel', endDrag);
+document.addEventListener('touchmove', function(e){
+  if(drag && drag.active){ e.preventDefault(); }
+}, {passive:false});
+
+/* 下一个要探索的念头：按定的时间从早到晚，取最近的一条 */
+function nextExploreIdea(){
+  var list = db.items.filter(function(i){ return i.kind === 'idea' && i.status === 'idea' && i.planAt; })
+    .sort(function(a,b){ return a.planAt - b.planAt; });
+  if(!list.length) return null;
+  return {it: list[0], due: list[0].planAt <= Date.now()};
+}
+/* 本周探索过的念头：有完成时间的都算，自动列出来，不用手抄 */
+function exploredThisWeek(){
+  var s = weekStartTs();
+  return db.items.filter(function(i){
+    return i.kind === 'idea' && (i.doneAt || i.readAt || 0) >= s;
+  });
+}
+/* 「什么时候探索」用两个普通下拉框，避开系统日期控件那个 yyyy/mm/日 的空占位 */
+function dayOptions(){
+  var out = [], d = new Date();
+  d.setHours(0,0,0,0);
+  for(var i=0;i<14;i++){
+    var x = new Date(d.getTime());
+    x.setDate(x.getDate() + i);
+    var w = '日一二三四五六'.charAt(x.getDay());
+    var name = i === 0 ? '今天' : (i === 1 ? '明天' : (i === 2 ? '后天' : '周' + w));
+    out.push({v: x.getTime(), label: name + ' ' + pad(x.getMonth()+1) + '-' + pad(x.getDate())});
+  }
+  return out;
+}
+function timeOptions(){
+  var out = [];
+  for(var h=8; h<24; h++){
+    out.push(pad(h) + ':00');
+    if(h < 23) out.push(pad(h) + ':30');
+  }
+  return out;
+}
+function fillPlan(daySel, timeSel, ts){
+  var opts = dayOptions(), html = '<option value="">不排时间</option>', hit = false;
+  for(var i=0;i<opts.length;i++){
+    html += '<option value="' + opts[i].v + '">' + opts[i].label + '</option>';
+    if(ts && dayStart(ts) === opts[i].v) hit = true;
+  }
+  if(ts && !hit){
+    var d = new Date(ts);
+    html += '<option value="' + dayStart(ts) + '">已定 ' + pad(d.getMonth()+1) + '-' + pad(d.getDate()) + '</option>';
+  }
+  daySel.innerHTML = html;
+  daySel.value = ts ? String(dayStart(ts)) : '';
+  var times = timeOptions(), th = '';
+  for(var j=0;j<times.length;j++){ th += '<option value="' + times[j] + '">' + times[j] + '</option>'; }
+  timeSel.innerHTML = th;
+  var t0 = ts ? (pad(new Date(ts).getHours()) + ':' + pad(new Date(ts).getMinutes())) : '20:00';
+  timeSel.value = t0;
+  if(!timeSel.value) timeSel.value = '20:00';
+  timeSel.disabled = !daySel.value;
+}
+function planFromPickers(daySel, timeSel){
+  var day = parseInt(daySel.value, 10);
+  if(!day) return 0;
+  var hm = String(timeSel.value || '20:00').split(':');
+  var d = new Date(day);
+  d.setHours(parseInt(hm[0], 10) || 0, parseInt(hm[1], 10) || 0, 0, 0);
+  return d.getTime();
+}
+function renderExplore(){
+  var running = !!db.running;
+  $('slotCard').hidden = running;
+  $('runCard').hidden = !running;
+  if(!running){
+    var nx = nextExploreIdea();
+    var due = !!(nx && nx.due);
+    $('planHead').textContent = due ? '现在该探索' : '接下来要探索的';
+    $('planVal').textContent = nx ? (due ? '到点了' : fmt(nx.it.planAt)) : '还没排时间';
+    $('planIdea').textContent = nx ? nx.it.text : '写念头时填上「什么时候探索」，到点这里就会提醒你。';
+    $('btnStart').textContent = due ? '开始探索这条' : '开始探索时段';
+  }else{
+    $('runTime').textContent = mmss(db.running.endAt - Date.now());
+    var cur = db.running.ideaId ? findItem(db.running.ideaId) : null;
+    $('runHead').textContent = cur ? ('正在探索：' + cur.text) : '探索时段进行中';
+  }
+
+  var ideas = ideaItems();
+  var done = ideaDoneItems().slice(0,5);
+  $('ideaCount').textContent = ideas.length + ' / ' + IDEA_LIMIT + (ideas.length >= IDEA_LIMIT ? ' · 满了，先处理一条' : '');
+  $('ideaList').innerHTML = ideas.length ? ideas.map(function(i){ return ideaHTML(i,'idea'); }).join('')
+    : '<div class="empty">队列是空的。冒出新念头就写一行，它会在这里等你。</div>';
+  $('ideaDoneBox').hidden = !done.length;
+  $('ideaDoneSum').textContent = '已处理的念头（最近 ' + done.length + ' 条）';
+  $('ideaDoneList').innerHTML = done.map(function(i){ return ideaHTML(i,'done'); }).join('');
+
+  $('sessionCount').textContent = db.sessions.length + ' 次';
+  $('sessionList').innerHTML = db.sessions.length ? db.sessions.map(function(s){
+    return '<div class="item"><div class="item-top"><span class="tag">探索</span><span class="date">' + fmt(s.date) + ' · ' + s.minutes + ' 分钟</span></div>'
+      + '<p class="item-text">' + esc(s.conclusion) + '</p>'
+      + '<p class="item-why">下一步：' + esc(s.next) + '</p></div>';
+  }).join('') : '<div class="empty">还没有记录。每次时段结束交一页笔记，就会出现在这里。</div>';
+}
+
+$('btnStart').addEventListener('click', function(){
+  var mins = parseInt($('durSel').value, 10) || 120;
+  var nx = nextExploreIdea();
+  var ideaId = (nx && nx.due) ? nx.it.id : null;
+  exploreEndShown = false;
+  db.running = {startAt: Date.now(), endAt: Date.now() + mins*60000, minutes: mins, ideaId: ideaId};
+  save(); renderExplore(); toast('开始：' + mins + ' 分钟后提醒你收尾');
+});
+$('btnEndNow').addEventListener('click', function(){ finishExplore(false); });
+$('mEndGo').addEventListener('click', function(){ $('mEnd').hidden = true; openNote(); });
+
+function finishExplore(fromTimer){
+  if(!db.running) return;
+  if(fromTimer){
+    if(exploreEndShown) return;   /* 同一轮只提醒一次，否则每秒都会响一次 */
+    exploreEndShown = true;
+    buzz(); $('mEnd').hidden = false;
+  }else{
+    openNote();
+  }
+  renderExplore();
+}
+var noteMinutes = 0, noteIdeaId = null;
+function openNote(){
+  noteMinutes = db.running ? db.running.minutes : 0;
+  noteIdeaId = db.running ? (db.running.ideaId || null) : null;
+  db.running = null; exploreEndShown = false; save();
+  $('noteC').value = ''; $('noteN').value = '';
+  $('noteSave').disabled = true;
+  $('mNote').hidden = false;
+  renderExplore();
+}
+function noteCheck(){
+  $('noteSave').disabled = !($('noteC').value.trim() && $('noteN').value.trim());
+}
+$('noteC').addEventListener('input', noteCheck);
+$('noteN').addEventListener('input', noteCheck);
+$('noteSave').addEventListener('click', function(){
+  if($('noteSave').disabled) return;
+  db.sessions.unshift({
+    id: uid(), date: Date.now(), minutes: noteMinutes,
+    conclusion: $('noteC').value.trim(), next: $('noteN').value.trim()
+  });
+  if(noteIdeaId){
+    var idea = findItem(noteIdeaId);
+    if(idea && idea.status === 'idea'){ idea.status = 'done'; idea.doneAt = Date.now(); }
+    noteIdeaId = null;
+  }
+  save();
+  $('mNote').hidden = true;
+  renderAll(); toast('一页笔记已存');
+});
+
+var wizard = null;
+function startWizard(){
+  var snap = db.items
+    .filter(function(i){ return i.kind === 'content' && (i.status === 'inbox' || i.status === 'todo') && !i.demo; })
+    .map(function(i){ return {id: i.id, st: i.status}; });
+  wizard = {step: 1, endAt: Date.now() + 30*60000, snap: snap, holes: '', explored: '', warned: false};
+  renderWizard();
+}
+function resolved(s){
+  var it = findItem(s.id);
+  if(!it) return true;
+  return s.st === 'inbox' ? it.status !== 'inbox' : it.status === 'lib';
+}
+function remaining(){
+  if(!wizard) return [];
+  return wizard.snap.filter(function(s){ return !resolved(s); });
+}
+function renderWizard(){
+  if(!wizard){ $('rvStart').hidden = false; $('rvWizard').hidden = true; return; }
+  $('rvStart').hidden = true;
+  $('rvWizard').hidden = false;
+  var step = wizard.step;
+  $('rvStep').textContent = '第 ' + step + ' 步 / 共 3 步 · ' + ['','清空收集箱','复盘时间黑洞','记录被探索的念头'][step];
+  $('rvTime').textContent = mmss(wizard.endAt - Date.now());
+  $('rvBack').hidden = (step === 1);
+  $('rvNext').textContent = (step === 3) ? '完成复盘' : '下一步';
+  $('rvHint').textContent = '';
+  var body = $('rvBody');
+  if(step === 1){
+    var left = remaining();
+    $('rvNext').disabled = left.length > 0;
+    $('rvHint').textContent = left.length
+      ? '还剩 ' + left.length + ' 条没有结局。没有「以后再说」这个选项。'
+      : '清完了。';
+    body.innerHTML = left.length
+      ? '<div class="list" style="margin-top:10px">' + left.map(function(s){
+          var it = findItem(s.id);
+          var mode = it.status === 'todo' ? 'todo' : 'inbox';
+          return itemHTML(it, mode);
+        }).join('') + '</div>'
+      : '<div class="empty" style="margin-top:10px">这一周的箱子清完了。</div>';
+  }else if(step === 2){
+    $('rvNext').disabled = !wizard.holes.trim();
+    body.innerHTML = '<p class="hint" style="margin-top:10px">复盘本周的「时间黑洞」——拯救被不知不觉吞掉的时间。只记录，不责备。</p>'
+      + '<textarea class="textarea" id="rvHoles" placeholder="比如：周三下午被一个 B 站念头带走了 3 小时">' + esc(wizard.holes) + '</textarea>'
+      + '<div class="chips" style="margin-top:10px"><button type="button" class="chip" id="rvNoHole">本周没有黑洞</button></div>';
+    $('rvHoles').addEventListener('input', function(){
+      wizard.holes = this.value;
+      $('rvNext').disabled = !wizard.holes.trim();
+    });
+    $('rvNoHole').addEventListener('click', function(){
+      wizard.holes = '本周没有计划外的黑洞。';
+      $('rvHoles').value = wizard.holes;
+      $('rvNext').disabled = false;
+    });
+  }else{
+    var ex = exploredThisWeek();
+    $('rvNext').disabled = !wizard.explored.trim();
+    body.innerHTML = '<p class="hint" style="margin-top:10px">这周探索过的念头（有完成时间的会自动出现在这里）：</p>'
+      + (ex.length
+          ? '<div class="list" style="margin-top:8px">' + ex.map(function(i){
+              return '<div class="item"><div class="item-top"><span class="tag idea">念头</span><span class="date">' + fmt(i.doneAt || i.readAt) + '</span></div>'
+                + '<p class="item-text">' + esc(i.text) + '</p></div>';
+            }).join('') + '</div>'
+          : '<div class="empty" style="margin-top:8px">这周还没有探索完的念头。</div>')
+      + '<textarea class="textarea" id="rvExplored" placeholder="这周探索的念头里，哪个值得继续？">' + esc(wizard.explored) + '</textarea>'
+      + '<div class="chips" style="margin-top:10px"><button type="button" class="chip" id="rvNoExplored">这周没有探索新念头</button></div>';
+    $('rvExplored').addEventListener('input', function(){
+      wizard.explored = this.value;
+      $('rvNext').disabled = !wizard.explored.trim();
+    });
+    $('rvNoExplored').addEventListener('click', function(){
+      wizard.explored = '这周没有探索新念头。';
+      $('rvExplored').value = wizard.explored;
+      $('rvNext').disabled = false;
+    });
+  }
+}
+$('btnRvStart').addEventListener('click', startWizard);
+$('rvBack').addEventListener('click', function(){ if(wizard && wizard.step > 1){ wizard.step--; renderWizard(); } });
+$('rvNext').addEventListener('click', function(){
+  if(!wizard || $('rvNext').disabled) return;
+  if(wizard.step < 3){ wizard.step++; renderWizard(); return; }
+  var cleared = wizard.snap.length;
+  var ex = exploredThisWeek().length;
+  db.reviews.unshift({id: uid(), date: Date.now(), cleared: cleared, holes: wizard.holes.trim(),
+    explored: wizard.explored.trim(), exploredCount: ex});
+  wizard = null;
+  save(); renderAll(); toast('复盘完成');
+});
+
+function renderReview(){
+  $('rvLast').textContent = db.reviews.length
+    ? '上次复盘：' + fmt(db.reviews[0].date) + '，清掉 ' + db.reviews[0].cleared + ' 条。'
+    : '还没做过复盘。';
+  $('reviewCount').textContent = db.reviews.length + ' 次';
+  $('reviewList').innerHTML = db.reviews.length ? db.reviews.map(function(r){
+    return '<div class="item"><div class="item-top"><span class="tag">复盘</span><span class="date">' + fmt(r.date) + '</span></div>'
+      + '<p class="item-text">清掉 ' + r.cleared + ' 条</p>'
+      + '<p class="item-why">黑洞：' + esc(r.holes) + '</p>'
+      + (r.explored ? '<p class="item-why">探索的念头：' + esc(r.explored) + '</p>' : '')
+      + (r.slot ? '<p class="item-why">下周探索：' + esc(r.slot) + '</p>' : '')
+      + '</div>';
+  }).join('') : '<div class="empty">还没有复盘记录。</div>';
+  renderWizard();
+}
+
+var libSrc = '全部';
+function renderLib(){
+  var fbox = $('libFilter');
+  var opts = ['全部','念头'].concat(db.sources);
+  if(opts.indexOf(libSrc) < 0) libSrc = '全部';
+  fbox.innerHTML = opts.map(function(s){
+    return '<button type="button" class="chip' + (s === libSrc ? ' on' : '') + '" data-libsrc="' + esc(s) + '">' + esc(s) + '</button>';
+  }).join('');
+  var q = $('libSearch').value.trim().toLowerCase();
+  var list = libItems().filter(function(i){
+    if(libSrc === '念头'){ if(i.kind !== 'idea') return false; }
+    else if(libSrc !== '全部' && i.source !== libSrc) return false;
+    if(!q) return true;
+    var hay = [i.text, i.why, i.url, i.next];
+    if(i.card){ hay = hay.concat([i.card.c1,i.card.c2,i.card.c3,i.card.q1,i.card.q2,i.card.q3,i.card.mean]); }
+    return hay.join(' ').toLowerCase().indexOf(q) >= 0;
+  });
+  $('libCount').textContent = list.length + ' 条';
+  $('libList').innerHTML = list.length ? list.map(function(i){
+    return i.kind === 'idea' ? ideaHTML(i,'lib') : itemHTML(i,'lib');
+  }).join('') : '<div class="empty">没有匹配的内容。</div>';
+}
+$('libSearch').addEventListener('input', renderLib);
+$('libFilter').addEventListener('click', function(e){
+  var b = e.target.closest('[data-libsrc]');
+  if(!b) return;
+  libSrc = b.getAttribute('data-libsrc');
+  renderLib();
+});
+
+$('btnBackup').addEventListener('click', function(){ $('mBackup').hidden = false; });
+$('bkClose').addEventListener('click', function(){ $('mBackup').hidden = true; });
+$('bkExport').addEventListener('click', function(){
+  var blob = new Blob([JSON.stringify(db, null, 2)], {type:'application/json'});
+  var url = URL.createObjectURL(blob);
+  var a = document.createElement('a');
+  var d = new Date();
+  a.href = url;
+  a.download = 'inbox-backup-' + d.getFullYear() + pad(d.getMonth()+1) + pad(d.getDate()) + '.json';
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(function(){ URL.revokeObjectURL(url); }, 1000);
+  toast('已导出');
+});
+$('bkCopy').addEventListener('click', function(){
+  var txt = JSON.stringify(db);
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(txt).then(function(){ toast('已复制，粘到备忘录里存好'); }, function(){ fallbackCopy(txt); });
+  }else{ fallbackCopy(txt); }
+});
+function fallbackCopy(txt){
+  var ta = document.createElement('textarea');
+  ta.value = txt; document.body.appendChild(ta); ta.select();
+  try{ document.execCommand('copy'); toast('已复制'); }catch(e){ toast('复制失败，请用导出文件'); }
+  ta.remove();
+}
+$('bkImportBtn').addEventListener('click', function(){ $('bkFile').click(); });
+$('bkFile').addEventListener('change', function(){
+  var f = this.files && this.files[0];
+  if(!f) return;
+  var r = new FileReader();
+  r.onload = function(){
+    try{
+      var d = JSON.parse(r.result);
+      if(!d || !Array.isArray(d.items)) { toast('这不是收集箱的备份文件'); return; }
+      var b = blank();
+      for(var k in b){ if(!(k in d)) d[k] = b[k]; }
+      db = migrate(d); save(); renderAll();
+      $('mBackup').hidden = true;
+      toast('导入成功，共 ' + db.items.length + ' 条');
+    }catch(e){ toast('导入失败：文件读不出来'); }
+  };
+  r.readAsText(f);
+  this.value = '';
+});
+var clearArmed = false;
+$('bkClear').addEventListener('click', function(){
+  if(!clearArmed){
+    clearArmed = true;
+    this.textContent = '再点一次确认清空';
+    setTimeout(function(){ clearArmed = false; $('bkClear').textContent = '清空全部数据'; }, 4000);
+    return;
+  }
+  clearArmed = false;
+  this.textContent = '清空全部数据';
+  db = blank(); save(); renderAll();
+  $('mBackup').hidden = true;
+  toast('已清空');
+});
+
+var lastDayKey = dayStart(Date.now());
+function tick(){
+  var now = Date.now();
+  if(t2 && !t2.expired){
+    var left = t2.endAt - now;
+    if(left <= 0){
+      t2.expired = true;
+      $('m2Time').textContent = '0:00';
+      buzz();
+      toast('2 分钟到了：读完了，还是进箱？');
+    }else{
+      $('m2Time').textContent = mmss(left);
+    }
+  }
+  if(db.running){
+    var l = db.running.endAt - now;
+    if(l <= 0){ finishExplore(true); }
+    else if(!$('runCard').hidden){ $('runTime').textContent = mmss(l); }
+  }
+  if(wizard){
+    var w = wizard.endAt - now;
+    $('rvTime').textContent = mmss(w);
+    if(w <= 0 && !wizard.warned){ wizard.warned = true; toast('30 分钟到了，收个尾就行'); }
+  }
+  /* 页面一直开着跨过零点时，自动把天数、颜色、超期提示刷新一遍 */
+  var today = dayStart(now);
+  if(today !== lastDayKey){
+    lastDayKey = today;
+    if(!drag){
+      renderInbox();
+      if(currentTab === 'inbox') checkExpired();
+    }
+  }
+}
+
+/* —— 使用统计：全部是真数据，示例条目不算 —— */
+function daysUsed(){
+  var first = (db.stats && db.stats.firstAt) ? db.stats.firstAt : Date.now();
+  var d = Math.round((dayStart(Date.now()) - dayStart(first)) / 86400000);
+  return d + 1;
+}
+function weekStartTs(){
+  var d = new Date();
+  d.setHours(0,0,0,0);
+  d.setDate(d.getDate() - ((d.getDay() + 6) % 7));   /* 周一算一周的第一天 */
+  return d.getTime();
+}
+function weekSessions(){
+  var s = weekStartTs();
+  return db.sessions.filter(function(x){ return x.date >= s; }).length;
+}
+function renderStats(){
+  $('statsLine').textContent =
+    '已用 ' + daysUsed() + ' 天 · 清掉 ' + ((db.stats && db.stats.cleared) || 0) + ' 条 · 本周探索 ' + weekSessions() + ' 次';
+}
+
+/* —— 改一条 —— */
+var editingId = null;
+function openEdit(id){
+  var it = findItem(id);
+  if(!it) return;
+  editingId = id;
+  $('edText').value = it.text || '';
+  $('edWhy').value = it.why || '';
+  $('edNext').value = it.next || '';
+  fillPlan($('edPlanDay'), $('edPlanTime'), it.planAt || 0);
+  var isIdea = it.kind === 'idea';
+  $('edWhy').hidden = isIdea;
+  $('edNext').hidden = !isIdea;
+  $('edPlanWrap').hidden = !isIdea;
+  $('mEdit').hidden = false;
+}
+$('edSave').addEventListener('click', function(){
+  var it = findItem(editingId);
+  if(!it) return;
+  var t = $('edText').value.trim();
+  if(!t){ toast('一句话不能空着'); $('edText').focus(); return; }
+  it.text = t;
+  if(it.kind === 'idea'){ it.next = $('edNext').value.trim(); it.planAt = planFromPickers($('edPlanDay'), $('edPlanTime')); }
+  else { it.why = $('edWhy').value.trim(); }
+  editingId = null;
+  $('mEdit').hidden = true;
+  save(); renderAll(); toast('改好了');
+});
+$('edCancel').addEventListener('click', function(){ editingId = null; $('mEdit').hidden = true; });
+
+/* —— 关于 —— */
+$('btnAbout').addEventListener('click', function(){ $('mAbout').hidden = false; });
+$('aboutClose').addEventListener('click', function(){ $('mAbout').hidden = true; });
+$('aboutBackup').addEventListener('click', function(){ $('mAbout').hidden = true; $('mBackup').hidden = false; });
+
+/* —— 清空示例 —— */
+$('btnDemoClear').addEventListener('click', function(){
+  var ids = db.items.filter(function(i){ return i.demo; }).map(function(i){ return i.id; });
+  if(!ids.length) return;
+  deleteMany(ids, '已清掉 ' + ids.length + ' 条示例');
+});
+
+function renderAll(){
+  renderInbox(); renderExplore(); renderReview(); renderLib();
+}
+$('tabs').addEventListener('click', function(e){
+  var b = e.target.closest('[data-tab]');
+  if(!b) return;
+  switchTab(b.getAttribute('data-tab'));
+});
+
+/* 「什么时候探索」两个下拉框：选了日期才让选时间 */
+fillPlan($('fPlanDay'), $('fPlanTime'), 0);
+$('fPlanDay').addEventListener('change', function(){ $('fPlanTime').disabled = !this.value; });
+$('edPlanDay').addEventListener('change', function(){ $('edPlanTime').disabled = !this.value; });
+
+renderAll();
+switchTab('inbox');
+setInterval(tick, 1000);
+
+if(db.running && db.running.endAt <= Date.now()){ finishExplore(true); }
+})();
+</script>
+</body>
+</html>
